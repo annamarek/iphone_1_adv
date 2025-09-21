@@ -1,0 +1,126 @@
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background-color: #f3f4f6;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 1rem;
+  
+}
+
+/* Card */
+.product-card {
+  max-width: 24rem;
+  width: 100%;
+  background-color: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -4px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 2px solid rgb(157, 157, 157); /* thickness + style + color */
+  border-radius: 8px;      /* optional rounded corners */
+  padding: 1rem;  
+}
+
+/* Icon */
+.icon-container {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 1rem;
+}
+
+.product-icon {
+  width: 50px;    /* sets width */
+  height: auto; 
+  color: #9ca3af;
+}
+
+/* Image */
+.product-image {
+  width: 66.66%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 0.75rem;
+  margin: 1rem 0;
+}
+
+/* Title */
+.product-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  text-align: center;
+  margin-top: 1rem;
+}
+
+/* Price */
+.price-container {
+  display: flex;
+  align-items: flex-end;
+  margin: 1rem 0 1.5rem 0;
+  margin-right: 200px;
+  font-size: 1.875rem;
+  font-weight: 700;
+}
+
+.price {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.currency {
+  font-size: 1.45rem;
+  margin-left: 0.5rem;
+}
+
+/* Button */
+.button-container {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+
+}
+
+.order-button {
+  background-color: #e5e7eb;
+  color: #000;
+  padding: 0.75rem 1.5rem;
+  border-radius: 9999px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  border: 2px solid rgb(157, 157, 157); /* thickness + style + color */
+  border-radius: 30px;      /* optional rounded corners */
+  padding: 1rem;  
+  padding: 0.75rem 3rem;
+}
+
+/* Bottom section */
+.bottom-section {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.875rem;
+  margin-top: 1rem;
+}
+
+.stock-status {
+  font-weight: 700;
+  color: #22c55e;
+}
+
+.product-code {
+  color: #9ca3af;
+}
